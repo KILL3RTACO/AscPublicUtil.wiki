@@ -16,7 +16,7 @@ var mr = new MapRenderer(width, height);
 In a CommonJS environment, such as Node.js, you can require it as a module:
 ```js
 var MapRenderer = require("/path/to/MapRenderer.js");
-var mr = new MapRenderer();
+var mr = new MapRenderer(width, height);
 ```
 
 # Setting the Canvas
