@@ -9,7 +9,7 @@ In the Browser environment, you must include the script in your html page:
 ```
 After the script is run, the global variable MapRenderer (window.MapRenderer) will be set. A new instance can created with the 'new' keyword:
 ```js
-var mr = new MapRenderer();
+var mr = new MapRenderer(width, height);
 ```
 
 ## CommonJS/Node
