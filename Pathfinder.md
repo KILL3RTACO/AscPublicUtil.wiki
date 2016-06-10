@@ -3,7 +3,7 @@ The Pathfinder utility is used for the shortest path between two points. Note th
 # Basic Usage
 The `Pathfinder` class (and friends) can be used in both CommonJS and Browser environments.
 
-# Browser
+## Browser
 In the Browser environment, you must include the script in your html page:
 ```html
 <script src='/path/to/Pathfinder.js'></script>
@@ -13,7 +13,7 @@ After the script is run, the global variable `Pathfinder` (`window.Pathfinder`) 
 var pf = new Pathfinder(options);
 ```
 
-# CommonJs/Node
+## CommonJs/Node
 In a CommonJS environment, such as Node.js, you can require it as a module:
 ```js
 var Pathfinder = require("/path/to/Pathfinder.js");
